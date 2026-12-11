@@ -1,0 +1,186 @@
+newmtl Lagoon
+Kd 0.00000 0.77647 0.78824
+Ks 0.68 0.68 0.68
+Ns 36
+Ke 0 0 0
+
+newmtl Petrol
+Kd 0.00000 0.44706 0.49804
+Ks 0.52 0.52 0.52
+Ns 36
+Ke 0 0 0
+
+newmtl Aqua
+Kd 0.27843 0.92941 0.87451
+Ks 0.46 0.46 0.46
+Ns 28
+Ke 0 0 0
+
+newmtl Pearl
+Kd 1.00000 0.98039 0.89804
+Ks 0.26 0.26 0.26
+Ns 28
+Ke 0 0 0
+
+newmtl Chrome
+Kd 0.77255 0.85098 0.88627
+Ks 0.88 0.88 0.88
+Ns 24
+Ke 0 0 0
+
+newmtl Glass
+Kd 0.09020 0.21176 0.32157
+Ks 0.28 0.28 0.28
+Ns 18
+Ke 0 0 0
+
+newmtl Rubber
+Kd 0.11373 0.12549 0.16471
+Ks 0.06 0.06 0.06
+Ns 28
+Ke 0 0 0
+
+newmtl Grille
+Kd 0.03529 0.07843 0.14510
+Ks 0.13 0.13 0.13
+Ns 28
+Ke 0 0 0
+
+newmtl Metal
+Kd 0.27843 0.31765 0.40000
+Ks 0.4 0.4 0.4
+Ns 28
+Ke 0 0 0
+
+newmtl Amber
+Kd 1.00000 0.53333 0.09412
+Ks 0.27 0.27 0.27
+Ns 25
+Ke 0.5 0.5 0.5
+
+newmtl Gold
+Kd 0.92549 0.67059 0.26667
+Ks 0.5 0.5 0.5
+Ns 28
+Ke 0 0 0
+
+newmtl Vermilion
+Kd 0.96078 0.16471 0.15686
+Ks 0.4 0.4 0.4
+Ns 25
+Ke 0.35 0.35 0.35
+
+newmtl Headlight
+Kd 1.00000 0.95686 0.73725
+Ks 0.5 0.5 0.5
+Ns 24
+Ke 0.92 0.92 0.92
+
+newmtl Asphalt
+Kd 0.28627 0.28235 0.34902
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Shoulder
+Kd 0.45882 0.43922 0.47843
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Yellow
+Kd 1.00000 0.73333 0.17255
+Ks 0 0 0
+Ns 1
+Ke 0.34 0.34 0.34
+
+newmtl Sand0
+Kd 0.90588 0.62745 0.39608
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Sand1
+Kd 0.93333 0.67843 0.44314
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Sand2
+Kd 0.95686 0.72157 0.46275
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Sand3
+Kd 0.87451 0.58431 0.36078
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Stone0
+Kd 0.63529 0.24314 0.18824
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Stone1
+Kd 0.75686 0.32157 0.19216
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Stone2
+Kd 0.87451 0.41176 0.25098
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Stone3
+Kd 1.00000 0.61569 0.32157
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Stone4
+Kd 0.52941 0.20784 0.21569
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Stone5
+Kd 0.72941 0.30588 0.21961
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Cactus0
+Kd 0.11373 0.46275 0.38824
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Cactus1
+Kd 0.28235 0.56471 0.29020
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Cactus2
+Kd 0.39608 0.56078 0.27451
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Post
+Kd 0.46667 0.25098 0.22353
+Ks 0 0 0
+Ns 28
+Ke 0 0 0
+
+newmtl Cloud
+Kd 1.00000 0.93333 0.82745
+Ks 0 0 0
+Ns 1
+Ke 0.79 0.79 0.79
+
